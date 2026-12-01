@@ -1,5 +1,5 @@
 {
-  "apiCalls": 2820,
+  "apiCalls": 2822,
   "visitors": 0,
   "totalVisitors": 64,
   "visitorData": {},
@@ -9,8 +9,8 @@
     "Instagram Downloader": 157,
     "YouTube Downloader V2": 157,
     "TikTok Downloader": 164,
-    "Text to Photo": 162,
-    "Free Fire Player Info": 163,
+    "Text to Photo": 163,
+    "Free Fire Player Info": 164,
     "ChatGPT AI Chat": 5,
     "AI Art Generator": 164,
     "AI Chat": 28,
@@ -24,6 +24,6 @@
     "Modrinth Search": 139,
     "Cinesubz Movie Downloader": 143
   },
-  "lastUpdated": "2026-12-01T18:31:00.128Z",
+  "lastUpdated": "2026-12-01T18:31:01.260Z",
   "lastVisitorDate": "2026-12-01"
 }
