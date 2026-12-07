@@ -1,15 +1,15 @@
 {
-  "apiCalls": 2915,
+  "apiCalls": 2918,
   "visitors": 0,
   "totalVisitors": 64,
   "visitorData": {},
   "endpointCalls": {
     "Modrinth Plugin Search": 59,
     "YouTube Downloader": 207,
-    "Instagram Downloader": 162,
+    "Instagram Downloader": 163,
     "YouTube Downloader V2": 163,
-    "TikTok Downloader": 169,
-    "Text to Photo": 168,
+    "TikTok Downloader": 170,
+    "Text to Photo": 169,
     "Free Fire Player Info": 169,
     "ChatGPT AI Chat": 5,
     "AI Art Generator": 170,
@@ -24,6 +24,6 @@
     "Modrinth Search": 145,
     "Cinesubz Movie Downloader": 149
   },
-  "lastUpdated": "2026-12-07T18:30:16.143Z",
+  "lastUpdated": "2026-12-07T18:30:22.562Z",
   "lastVisitorDate": "2026-12-07"
 }
