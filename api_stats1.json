@@ -1,5 +1,5 @@
 {
-  "apiCalls": 3045,
+  "apiCalls": 3046,
   "visitors": 1,
   "totalVisitors": 64,
   "visitorData": {
@@ -8,7 +8,7 @@
   "endpointCalls": {
     "Modrinth Plugin Search": 59,
     "YouTube Downloader": 215,
-    "Instagram Downloader": 170,
+    "Instagram Downloader": 171,
     "YouTube Downloader V2": 171,
     "TikTok Downloader": 179,
     "Text to Photo": 176,
@@ -26,6 +26,6 @@
     "Modrinth Search": 153,
     "Cinesubz Movie Downloader": 157
   },
-  "lastUpdated": "2026-12-15T18:30:20.552Z",
+  "lastUpdated": "2026-12-15T18:30:25.454Z",
   "lastVisitorDate": "2026-12-15"
 }
